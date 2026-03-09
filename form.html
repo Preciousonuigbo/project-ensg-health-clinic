@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <header>
+        <!--HEADER AND NAVIGATION-->
+
+        <h1>LifeCare Health Center</h1>
+        <p>Your trusted partner in community healthcare.</p>
+
+        <nav>
+            <ul>
+                <li><a href="#homepage service">Homepage Service</a></li>
+                <li><a href="#doctor's table">Doctor's Table</a></li>
+                <li><a href="#appointment booking form">Appointment Booking Form </a></li>
+                <li><a href="#health tips">Health Tips</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <Main>
+
+     <section id="homepage service">
+        <h2>Welcome to life care health center</h2>
+        <p>Life care health center provide an amazing service at its' peak .We have amazing and qualify doctors and nurses that are ready and willingly to attain to you and serve you to the best</p>
+        <p>Life care health center is situated in Enugu and have performs succefully different kinds of surgeries in the last few years and our customers feedback is wonderful</p>
+        <img 
+        src="./Life care image" 
+        alt="life care image"
+        width="300"
+        height="300">
+        <blockquote>
+            Reasons you should consider choosen us as your health provider are:
+        </blockquote>
+        <ul>
+            <li>We have <em>qualify Doctors and nurses</em> </li>
+            <li>We have <em>functional and morden facilities </em></li>
+            <li>Our <strong>price is relatively affordable</strong></li>
+            <li>we provide <em> home services for patients</em></li>
+            <li> we have <em>247 unterrupted power supply</em></li>
+        </ul>
+    </section>
+            <!--section id-->
+
+    <section id="Service">
+        
+        <dl>
+            <dt>
+                What is Marternity Service
+            </dt>
+            <dd>
+                Marternity Service is a service rendered for pregnant women mostly to give birth and other child related
+            </dd>
+            <dt>What is pharmercy</dt>
+            <dd>pharmacy is a section or place where approve drugs are sold</dd>
+        
+             <dt>what is emergency care</dt>
+             <dd>emergency care is a section in the hospital that receive critical patients that need urgent medical attention</dd>
+        </dl>
+    <article>
+        <h3>Diagnostic service</h3>
+        <p>pathology,radiology,and professional services assist in diagnosis</p>
+    </article>
+    <article>
+        <h3>Nursing service</h3>
+        <p>Nursing personnel provide various care to patients across various wards</p>
+    </article>
+    </section>
+
+    <section id="doctor's table">
+        <caption>Clinic Doctors</caption>
+
+        <table border="1">
+            <thead></thead>
+  
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Specialization</th>
+                <th>Qualification</th>
+                <th>Available Days</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="3">Dr. Bob Johnson</td>
+                    <td rowspan="3">Orthopedic Surgeon</td>
+                    <td rowspan="3">MBBS, MS</td>
+                    <td>Monday</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                </tr>
+                <tr>
+                    <td>Dr. John Smith</td>
+                    <td>Cardiologist</td>
+                    <td>MBBS, MD</td>
+                    <td>Monday, Tuesday, Wednesday</td>
+                </tr>
+                <tr>
+                    <td>Dr. Jane Doe</td>
+                    <td>Pediatrician</td>
+                    <td>MBBS, DCH</td>
+                    <td>Tuesday, Thursday</td>
+                </tr>
+                <tr>
+                    <td>Dr. Alice Brown</td>
+                    <td>General Practitioner</td>
+                    <td>MBBS</td>
+                    <td>Monday, Friday</td>
+                </tr>
+                <tr>
+                    <td>Dr. Mike Davis</td>
+                    <td>Dermatologist</td>
+                    <td>MBBS, MD</td>
+                    <td>Monday, Thursday</td>
+                </tr>
+                <tr>
+                    <td>Dr. Emma Taylor</td>
+                    <td>Neurologist</td>
+                    <td>MBBS, DM</td>
+                    <td>Tuesday, Friday</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="appointment booking form">
+        <form>
+            <fieldset>
+                <legend>Personal Info</legend>
+                <Label for="Fullname">Full Name</Label><br>
+                <input type="text" id="Fullname" name="Full name" placeholder="Enter your full name"><br>
+
+                <label for="DOB">Date of Birth</label><br>
+                <input type="date" id="DOB" name="Date of Birth"><br>
+
+                <label for="Email">Email</label><br>
+                <input type="email" id="Email" name="email" placeholder="example@gmail.com"><br>
+
+                <label for="tel">Phone Number</label><br>
+                <input type="tel" id="tel" name="Phone number" placeholder="+234 9100000000"><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Appointment info</legend>
+                <label for="Doctor">Preferred Doctor</label><br>
+                <select name="Preferred doctor" id="Doctor">
+                <option value="">select</option>
+                <option value="Dr Nnedimma">Dr. Nnedimma</option>
+                <option value="Dr Mmesoma">Dr. Mmesoma</option>
+                <option value="Dr Nenye">Dr. Nenye</option>
+                <option value="Dr Onuigbo">Dr. Onuigbo</option>
+                <option value="Dr Azubike">Dr. Azubike</option>
+                </select><br>
+
+                <label for="Appointment date">Appointment date</label><br>
+                <input type="date" id="Appointment date" name="Appointment date"><br>
+
+                <label for="Appointment time">Appointment time</label><br>
+                <input type="datetime-local" name="Appointment time" id="Appointment time"><br>
+
+                <label for="Reason for visit">Reason for visit</label><br>
+                <textarea name="Reason for visit" id="Reason for visit"></textarea><br>
+
+                <label for="Patient type">Patient type</label><br>
+
+                <input type="radio" id="New patient" value="New patient">
+                <label for="New patient">New Patient</label><br>
+
+                <input type="radio" id="Returing Patient" value="Returning patient">
+                <label for="Returning Patient">Returning patient</label><br>
+            
+                <label for="Insurance">Insurance available</label><br>
+
+                <input type="checkbox" id="Yes" value="yes">
+                <label for="yes">Yes</label><br>
+                <input type="checkbox" id="no" value="no">
+                <label for="No">No</label>
+            </fieldset>
+        </form>
+    </section>
+
+    <section id="health tips">
+        <h2>Health Tips</h2>
+        <article>
+            <h3>Stay Hydrated</h3>
+            <p>
+                Drinking enough water daily helps regulate body temperature,
+                improve digestion, and maintain healthy skin.
+                Aim to drink at least 6–8 glasses of water every day.
+            </p>
+        </article>
+
+        <article>
+            <h3>Eat Balanced Meals</h3>
+            <p>
+                A healthy diet should include fruits, vegetables,
+                whole grains, protein, and healthy fats.
+                Balanced meals help strengthen the immune system.
+            </p>
+        </article>
+
+        <article>
+            <h3>Exercise Regularly</h3>
+            <p>
+                Physical activity improves heart health,
+                strengthens muscles, and boosts mental health.
+                Try to exercise for at least 30 minutes daily.
+            </p>
+        </article>
+
+        <article>
+            <h3>Get Enough Sleep</h3>
+            <p>
+                Adults should get 7–9 hours of sleep each night.
+                Proper sleep helps the body recover and improves concentration.
+            </p>
+        </article>
+
+        <article>
+            <h3>Regular Medical Checkups</h3>
+            <p>
+                Routine health checkups help detect health issues early
+                and prevent serious complications.
+            </p>
+        </article>
+
+    </section>
+
+    <footer>
+
+        <section id="contact">
+            <h3>LifeCare Health Centre</h3>
+            <p>Providing reliable healthcare services and wellness education.</p>
+
+            <h4>Contact Us</h4>
+
+            <p>Email:
+                <a href="mailto:info@lifecarehealthcentre.com">
+                    info@lifecarehealthcentre.com
+                </a>
+            </p>
+
+            <p>Phone:
+                <a href="tel:+2340000000000">
+                    +234 000 000 0000
+                </a>
+            </p>
+        <p>WhatsApp:
+                <a href="https://wa.me/2340000000000" target="_blank">
+                    Chat with us on WhatsApp
+                </a>
+            </p>
+
+
+            <address>
+                Address: Enugu, Nigeria
+            </address>
+
+            <h4>Quick Links</h4>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Health Tips</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <p>© 2026 LifeCare Health Centre. All rights reserved.</p>
+        </section>
+    </footer>
+
+    </Main>
+
+
+</body>
+</html>
